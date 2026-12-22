@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSafe | Cybersecurity Awareness</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="shield">◆</span> CyberSafe</a>
+    <nav><a href="#tools">Security Tools</a><a href="#learn">Learn</a><a href="#quiz">Quiz</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">STAY ALERT. STAY SECURE.</p>
+        <h1>Your first step to a<br><span>safer digital world.</span></h1>
+        <p class="intro">Learn how to identify online threats, check password strength and build safer digital habits.</p>
+        <a class="primary" href="#tools">Explore security tools</a>
+      </div>
+      <div class="hero-art" aria-label="Cybersecurity shield illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="big-shield">✓</div><div class="small-tag">PROTECTED</div>
+      </div>
+    </section>
+
+    <section id="tools" class="section">
+      <p class="eyebrow">PRACTICAL CHECKS</p><h2>Security tools</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">✉</div><h3>Phishing checker</h3>
+          <p>Review a suspicious message for common warning signs. This is an educational check, not a guarantee.</p>
+          <textarea id="emailText" placeholder="Paste the email or message text here..."></textarea>
+          <button id="checkPhishing">Check message</button><p id="phishingResult" class="result" aria-live="polite"></p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🔑</div><h3>Password strength</h3>
+          <p>Check a password locally in your browser. Do not enter a password you currently use.</p>
+          <input id="password" type="password" placeholder="Try a sample password">
+          <div class="meter"><span id="meterFill"></span></div>
+          <p id="passwordResult" class="result" aria-live="polite">Strength: Not checked</p>
+          <button id="checkPassword">Check strength</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="learn" class="section learn">
+      <p class="eyebrow">KNOW THE RISKS</p><h2>Common cyber threats</h2>
+      <div class="threat-grid">
+        <article><span>🎣</span><h3>Phishing</h3><p>Fake messages that try to trick people into sharing passwords, payment details or other private information.</p></article>
+        <article><span>🦠</span><h3>Malware</h3><p>Harmful software designed to damage devices, steal information or gain unauthorized access.</p></article>
+        <article><span>🌐</span><h3>Unsafe networks</h3><p>Untrusted public Wi-Fi can expose activity. Avoid sensitive transactions on networks you do not trust.</p></article>
+        <article><span>🔐</span><h3>Password attacks</h3><p>Attackers may guess reused or weak passwords. Use unique passwords and multi-factor authentication.</p></article>
+      </div>
+    </section>
+
+    <section class="section tips">
+      <div><p class="eyebrow">QUICK CHECKLIST</p><h2>Build safer habits</h2></div>
+      <ul>
+        <li>Use a unique, long password for every important account.</li>
+        <li>Turn on multi-factor authentication wherever possible.</li>
+        <li>Check the sender and link address before clicking.</li>
+        <li>Install updates from trusted sources.</li>
+        <li>Back up important files regularly.</li>
+        <li>Never share OTPs or verification codes.</li>
+      </ul>
+    </section>
+
+    <section id="quiz" class="section quiz">
+      <p class="eyebrow">TEST YOUR KNOWLEDGE</p><h2>Cybersecurity mini quiz</h2>
+      <div class="quiz-box">
+        <p id="questionCount" class="muted">Question 1 of 5</p>
+        <h3 id="question">What should you do with an unexpected email asking for your password?</h3>
+        <div id="answers" class="answers"></div>
+        <p id="quizFeedback" aria-live="polite"></p>
+        <button id="nextQuestion" disabled>Next question</button>
+        <p id="score" class="result"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><strong>CyberSafe</strong><p>Cybersecurity Awareness & Phishing Detection — Student Mini Project</p><small>Educational use only. This website does not connect to email accounts or send data to a server.</small></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
